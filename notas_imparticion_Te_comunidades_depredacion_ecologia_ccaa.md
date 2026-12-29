@@ -18,5 +18,6 @@
 * **Tareas / Ideas para el siguiente curso:**
   
   - [ ] Modificar todo para ajustarlo a lo que haya concluido sobre el comentario anterior.
+  - [ ] Aportar el guión con la transcripción como material de estudio. Discutir en clase las dudas que surgan y, sobre todo, los aspectos aplicados de la depredación
   
   
